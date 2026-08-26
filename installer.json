@@ -1,7 +1,7 @@
 {
   "App": {
     "name": "felix",
-    "version": "1.0.55"
+    "version": "1.0.69"
   },
   "documents": {
     "Builder:Page Builder": {
@@ -17,7 +17,7 @@
       "type": "Web App",
       "name": "felix",
       "description": "Constructora Félix Ramírez",
-      "version": "1.0.55",
+      "version": "1.0.69",
       "autor": "alfredrz2012@gmail.com",
       "icon": "HardHat",
       "footer_height": "",
