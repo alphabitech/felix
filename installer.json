@@ -14,7 +14,7 @@
       "__app__": "loopar"
     },
     "App:felix": {
-      "type": "Web App",
+      "has_website": 1,
       "name": "felix",
       "description": "Constructora Félix Ramírez",
       "version": "1.0.69",
@@ -106,19 +106,10 @@
       ],
       "info": ""
     },
-    "Entity:Module Group": {
-      "__app__": "loopar"
-    },
-    "Module Group:modules": {
-      "name": "modules",
-      "description": "Modules",
-      "in_sidebar": 1
-    },
     "Module:felix": {
       "name": "felix",
       "description": "felix",
       "app_name": "felix",
-      "module_group": "modules",
       "icon": "HardHat",
       "in_sidebar": 1
     },
