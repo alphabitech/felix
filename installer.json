@@ -1,7 +1,7 @@
 {
   "App": {
     "name": "felix",
-    "version": "1.0.69"
+    "version": "1.0.70"
   },
   "documents": {
     "Builder:Page Builder": {
@@ -14,22 +14,25 @@
       "__app__": "loopar"
     },
     "App:felix": {
-      "has_website": 1,
       "name": "felix",
       "description": "Constructora Félix Ramírez",
-      "version": "1.0.69",
+      "version": "1.0.70",
       "autor": "alfredrz2012@gmail.com",
       "icon": "HardHat",
-      "footer_height": "",
-      "col_padding": "",
-      "col_margin": "",
+      "is_template": 0,
       "logo": "[{\"name\":\"felix-logo.png\",\"type\":\"image\",\"src\":\"/assets/public/felix-logo.png\"}]",
       "logo_dark": "[{\"name\":\"felix-logo-dark.png\",\"type\":\"image\",\"src\":\"/assets/public/felix-logo-dark.png\"}]",
       "logo_mini": "[{\"name\":\"felix-logo-mini.png\",\"type\":\"image\",\"src\":\"/assets/public/felix-logo-mini.png\"}]",
       "logo_mini_dark": "[{\"name\":\"felix-logo-mini.png\",\"type\":\"image\",\"src\":\"/assets/public/felix-logo-mini.png\"}]",
       "favicon": "[{\"name\":\"felix-favicon.png\",\"type\":\"image\",\"src\":\"/assets/public/felix-favicon.png\"}]",
+      "info": "",
+      "has_website": 1,
       "logo_width": 180,
       "logo_height": "80",
+      "default_language": "en",
+      "noindex": 0,
+      "gap": "1",
+      "col_padding": "",
       "has_footer": 1,
       "footer": "<div style=\"display: flex; flex-wrap: wrap; justify-content: space-between; padding: 40px 20px; color: inherit; gap: 30px; border-top: 8px solid #f59e0b;\">\r\n  <div style=\"flex: 1; min-width: 280px;\">\r\n    ### 🏗️ Constructora Félix Ramírez\r\n\r\n    Construcción en concreto y bloque en el departamento de Yoro, Honduras. Viviendas, apartamentos comerciales, reparaciones y adiciones, con años de experiencia y trabajo garantizado.\r\n\r\n    📍 **Zona de servicio:** Victoria, Subirana y Cedritos — Yoro, Honduras\r\n    📞 **Teléfono / WhatsApp:** [+504 9396-4980](https://wa.me/50493964980)\r\n\r\n    **Horario de atención:**\r\n    **Lunes a viernes:** 7:00 AM – 5:00 PM\r\n    **Sábado:** 7:00 AM – 12:00 M\r\n    **Domingo:** Cerrado\r\n  </div>\r\n\r\n  <div style=\"flex: 1; min-width: 280px;\">\r\n    ### 🔨 Nuestros Servicios\r\n\r\n    * Viviendas de concreto y bloque\r\n    * Apartamentos comerciales\r\n    * Adiciones y ampliaciones\r\n    * Reparaciones y mantenimiento\r\n    * Obra gris y fundición de losas\r\n    * Repello, cerámica y acabados\r\n    * Soldadura: portones, verjas y estructuras\r\n    * Ebanistería y muebles a medida\r\n    * Presupuesto gratis\r\n  </div>\r\n</div>",
       "has_copyright": 1,
@@ -48,7 +51,8 @@
           "link": "Inicio",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 296
         },
         {
           "parent_document": "App",
@@ -57,7 +61,8 @@
           "link": "Nosotros",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 297
         },
         {
           "parent_document": "App",
@@ -66,7 +71,8 @@
           "link": "Servicios",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 298
         },
         {
           "parent_document": "App",
@@ -75,7 +81,8 @@
           "link": "Gallery",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 299
         },
         {
           "parent_document": "App",
@@ -84,7 +91,8 @@
           "link": "Opiniones",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 300
         },
         {
           "parent_document": "App",
@@ -93,7 +101,8 @@
           "link": "Contacto",
           "parent_menu": null,
           "document_parent_name": null,
-          "router_only": 0
+          "router_only": 0,
+          "__position__": 301
         }
       ],
       "menu_actions": [
@@ -101,15 +110,17 @@
           "parent_document": "App",
           "name": "g70u8sj7rHwZ4We",
           "icon": "SiFacebook",
-          "action": "https://www.facebook.com/felixnoe.ramirez.3"
+          "action": "https://www.facebook.com/felixnoe.ramirez.3",
+          "__position__": 15,
+          "label": null
         }
-      ],
-      "info": ""
+      ]
     },
     "Module:felix": {
       "name": "felix",
       "description": "felix",
       "app_name": "felix",
+      "app_description": "Constructora Félix Ramírez",
       "icon": "HardHat",
       "in_sidebar": 1
     },
